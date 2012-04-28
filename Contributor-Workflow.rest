@@ -6,7 +6,7 @@ Everyone is welcome to contribute code to the project. This document explain our
 Prerequisites
 -------------
 
-All contributors need to have an account at [Github](https://github.com) and to sign the [CLA agreement](https://github.com/zikula/core/wiki/Zikula-Contributor-License-Agreement) at https://admin.zikula.org/ (new registration required).
+All contributors need to have an account at `Github <https://github.com>`_ and to sign the `CLA agreement <https://github.com/zikula/core/wiki/Zikula-Contributor-License-Agreement>`_ at https://admin.zikula.org/ (new registration required).
 
 Setup
 -----
@@ -15,7 +15,7 @@ This is only done once for each project you wish to contribute to.
 
 .. note::
 
-    In this example we'll fork the github.com/zikula/core repository.  'zikula' is the Github username, and 'core' is the repository name.  We're using 'zikula/core' to refer to this repository.  If you are contributing to another repository, say github.com/foo/bar then simply replace the username and repository accordingly, e.g 'foo/bar'.
+In this example we'll fork the github.com/zikula/core repository.  'zikula' is the Github username, and 'core' is the repository name.  We're using 'zikula/core' to refer to this repository.  If you are contributing to another repository, say github.com/foo/bar then simply replace the username and repository accordingly, e.g 'foo/bar'.
 
 Simply fork the project repository https://github.com/zikula/core by pressing the `fork` button on the website.
 
@@ -30,7 +30,7 @@ Add your fork as a remote:
 
 .. note::
 
-    'core' points to the main Zikula repository.  The remote called 'your_username' points to your fork.  Using this naming makes it easier for you to know which repository you are referring to.  If you are already fluent with GIT you may choose any remote naming schema you prefer.
+'core' points to the main Zikula repository.  The remote called 'your_username' points to your fork.  Using this naming makes it easier for you to know which repository you are referring to.  If you are already fluent with GIT you may choose any remote naming schema you prefer.
 
 Keeping your code up to date with rebase.
 
@@ -40,11 +40,11 @@ Keeping your code up to date with rebase.
 
 .. note::
 
-   Your public fork's only purpose is to public your patches, there is absolutely no reason to push your local `master` branch (or other branches present in the central repository you have forked from, e.g. `release-1.3`).
+Your public fork's only purpose is to public your patches, there is absolutely no reason to push your local `master` branch (or other branches present in the central repository you have forked from, e.g. `release-1.3`).
 
 .. note::
 
-    We use rebase to prevent unnecessary merge commits when syncronising with the upstream repositories. It rewinds your work, updates from the central repository, then replays your work on top. This keeps a linear, logical history.
+We use rebase to prevent unnecessary merge commits when syncronising with the upstream repositories. It rewinds your work, updates from the central repository, then replays your work on top. This keeps a linear, logical history.
 
 Contributing
 ------------
@@ -118,5 +118,5 @@ Guidelines
 
 Please follow these guidelines when contributing
 
-  * [Coding Standards](https://github.com/zikula/core/wiki/Coding-Standards)
-  * [Commit Guidelines](https://github.com/zikula/core/wiki/Commit-Guidelines)
+  * `Coding Standards <https://github.com/zikula/core/wiki/Coding-Standards>`_
+  * `Commit Guidelines <https://github.com/zikula/core/wiki/Commit-Guidelines>`_
