@@ -30,3 +30,8 @@ With respect to your contribution, you represent that:
   - you are authorized to sign this contract on behalf of your company (if identified below).
 
 These terms will be governed by the laws of the State of Delaware and applicable U.S. Federal law. Any choice of law rules will not apply.
+
+Electronic signature
+--------------------
+
+You may sign this agreement electronically at the [Zikula Account Administration Website](https://admin.zikula.org/zas/account) (new registration is required).
