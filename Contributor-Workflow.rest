@@ -49,9 +49,9 @@ We use rebase to prevent unnecessary merge commits when syncronising with the up
 Contributing
 ------------
 
-To contribute a patch simply `git fetch` to syncronise the the remotes. Note `git fetch` does not update any checked out repositories, it just sycronises the upstream repos locally as `<remote_name>/<branch_name>`
+To contribute a patch simply ``git fetch`` to syncronise the the remotes. Note ``git fetch`` does not update any checked out repositories, it just sycronises the upstream repos locally as ``<remote_name>/<branch_name>``
 
-Make a branch from the upstream remote you want to update. In the example below we'll submit a bug-fix to the `release-1.3` branch::
+Make a branch from the upstream remote you want to update. In the example below we'll submit a bug-fix to the ``release-1.3`` branch::
 
     git branch ticket_1234 core/release-1.3
     git checkout ticket_1234
@@ -87,27 +87,39 @@ for example::
 Contribution Workflow
 ---------------------
 
-When you are ready to submit the branch to the main project simply visit your fork URL, e.g. http://github.com/bob/core, select the branch you want and then press the `PULL REQUEST` button. **MAKE VERY SURE** you tell Github the correct branch you intend your patch for.
+When you are ready to submit the branch to the main project simply visit your fork URL, e.g. http://github.com/bob/core, select the branch you want and then press the ``PULL REQUEST`` button. **MAKE VERY SURE** you tell Github the correct branch you intend your patch for.
 
-Above the PULL REQUEST dialog you will see something like
+Above the PULL REQUEST dialog you will see something like:
 
-    **You're asking core to pull 3 commits into `core:master` from `drak:classloader`**
+    **You're asking core to pull 3 commits into core:master from drak:classloader**
 
 Github does not/cannot detect which branch you intend your patch for, so if this is wrong, press the `[change commits]` button then on the left where is says `Base branch · tag · commit`, you want to select the target branch for your patch.
 
-The collaborator who reviews your contribution may ask you some questions or ask you to modify some stuff before completing the merge.  You can simply continue to push your branch to your fork and it will be tracked in the same PULL REQUEST at Github. Very occassionally you will be asked to squash or rebase your branch. If you do this, you might need to force push your topic branch to your fork with `git push your_repo +topic_1234` or `git push -f your_repo topic_1234` which are the same.
+The collaborator who reviews your contribution may ask you some questions or ask you to modify some stuff before completing the merge.  You can simply continue to push your branch to your fork and it will be tracked in the same ``PULL REQUEST`` at Github. Very occassionally you will be asked to squash or rebase your branch. If you do this, you might need to force push your topic branch to your fork with ``git push your_repo +topic_1234`` or ``git push -f your_repo topic_1234`` which are the same.
 
-When your branch has been merged, you can remove it from your public fork with `git push your_repo :topic_1234` and of course you can delete it locally with `git branch -d topic_1234` (note you need to checkout another branch before GIT will allow you to delete the branch).
+When your branch has been merged, you can remove it from your public fork with ``git push your_repo :topic_1234`` and of course you can delete it locally with ``git branch -d topic_1234`` (note you need to checkout another branch before GIT will allow you to delete the branch).
 
 Pull Request Template
 ---------------------
+
+The title field must adhere to the following template::
+
+    [component name] <description>
+
+For example
+
+    [HookDispatcher] Added fluid interface to dispatcher method
+
+If the PR is not ready to be merged, you may prefix with ``[WIP]``. This allows feedback to come in while perfecting the PR and let's the maintainers know the PR is not ready for merge. If the PR is simply in RFC stage, prefix with ``[RFC]``::
+
+   [WIP][AdminModule] Added js drag and drop to menus
 
 All pull requests must have the following template in the description dialog box::
 
     Bug fix: [yes|no]
     Feature addition: [yes|no]
     Backwards compatibility break: [yes|no]
-    Tests pass: [yes|no]
+    Tests pass: [yes|no|na]
     Fixes the following tickets: [comma separated list of tickets fixed by the PR]
     Todo: [list of todos pending]
     License of the code: LGPLv3+
@@ -127,7 +139,7 @@ For example::
 Feature Request Workflow
 ------------------------
 
-If you want to contribute a feature, you must submit a feature request in the ticket tracker.  Before doing this you might want to discuss the feature on the mailing list or other medium to refine the idea.
+If you want to contribute a feature, you can open a ticket or start a proof of concept PR. Before doing this you might want to discuss the feature on the mailing list or other medium to refine the idea.
 
 Once the feature has been submitted to the tracker it will be assigned to a milestone by the project lead and you can begin work on the ticket as above.
 
