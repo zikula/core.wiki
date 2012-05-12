@@ -106,7 +106,7 @@ The title field must adhere to the following template::
 
     [component name] <description>
 
-For example
+For example::
 
     [HookDispatcher] Added fluid interface to dispatcher method
 
