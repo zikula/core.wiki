@@ -136,6 +136,8 @@ For example::
     License of the code: LGPLv3+
     Documentation PR: #9876
 
+Below this, you may add any extra information and description text required. Please be as descriptive and informative as possible.
+
 Feature Request Workflow
 ------------------------
 
