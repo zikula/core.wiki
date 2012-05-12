@@ -99,6 +99,31 @@ The collaborator who reviews your contribution may ask you some questions or ask
 
 When your branch has been merged, you can remove it from your public fork with `git push your_repo :topic_1234` and of course you can delete it locally with `git branch -d topic_1234` (note you need to checkout another branch before GIT will allow you to delete the branch).
 
+Pull Request Template
+---------------------
+
+All pull requests must have the following template in the description dialog box:
+
+    Bug fix: [yes|no]
+    Feature addition: [yes|no]
+    Backwards compatibility break: [yes|no]
+    Tests pass: [yes|no]
+    Fixes the following tickets: [comma separated list of tickets fixed by the PR]
+    Todo: [list of todos pending]
+    License of the code: LGPLv3+
+    Documentation PR: [The reference to the documentation PR if any]
+
+For example:
+
+    Bug fix: yes
+    Feature addition: no
+    Backwards compatibility break: yes
+    Tests pass: yes
+    Fixes the following tickets: #1234, #4321
+    Todo: -
+    License of the code: LGPLv3+
+    Documentation PR: #9876
+
 Feature Request Workflow
 ------------------------
 
