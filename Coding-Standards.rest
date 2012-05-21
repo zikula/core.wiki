@@ -1,7 +1,9 @@
 Coding standards and Conventions
 ================================
 
-When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code.
+When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code. Existing code can be easily reformatted in most IDEs or using the `PHP-CS-Fixer`_ utility.
+
+Please configure your IDE/editor to comply with these standards by default to reduce accidental error.
 
 PHP Files
 ---------
