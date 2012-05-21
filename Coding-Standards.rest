@@ -109,7 +109,7 @@ When concatenating strings, use double quotes where possible.  Here are some exa
 Negative conditional statements
 -------------------------------
 
-If using 'not' logic, the explanation mark should immediately precede the condition::
+If using 'not' logic, the exclamation mark should immediately precede the condition::
 
     if (!$foo) {
         // code
