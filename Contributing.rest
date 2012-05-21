@@ -46,8 +46,8 @@ Your public fork's only purpose is to public your patches, there is absolutely n
 
 We use rebase to prevent unnecessary merge commits when syncronising with the upstream repositories. It rewinds your work, updates from the central repository, then replays your work on top. This keeps a linear, logical history.
 
-Contributing
-------------
+Patches
+-------
 
 To contribute a patch simply ``git fetch`` to syncronise the the remotes. Note ``git fetch`` does not update any checked out repositories, it just sycronises the upstream repos locally as ``<remote_name>/<branch_name>``
 
