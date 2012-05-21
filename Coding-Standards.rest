@@ -77,7 +77,7 @@ Interfaces must be suffixed with the word ``Interface``. Generally classes in su
 Class and interface Conventions
 -------------------------------
 
-The following rules apply to all classes and interfaces::
+The following rules apply to all classes and interfaces:
 
   - Declare constants first.
   - Declare static variables after constants.
@@ -97,7 +97,7 @@ Reasons for double quotes are to evaluate variables or properties, or to avoid u
     $message = 'John wants you to call him today";
     $message = "Today's news is good for a change";
 
-When concatenating strings, use double quotes where possible.  Here are some examples of this.
+When concatenating strings, use double quotes where possible.  Here are some examples of this::
 
     $fullName = "$firstName $lastName";
     $include = "$this->basePath/$filename.php";
@@ -148,7 +148,7 @@ Shortcut conditional assignment should have a parenthesis around the condition::
 Method Naming Conventions
 -------------------------
 
-Class methods should have standards naming that is linguistically meaningful and consistent.
+Class methods should have standards naming that is linguistically meaningful and consistent::
 
     getFoo()  - getter for foo.
     getFoos() - get all foo collection.
@@ -210,19 +210,19 @@ All functions (except lambda functions) and class methods must have a docblock t
 Author Annotations
 ------------------
 
-@author annotations are not permitted. There are specific reason for this which is worth mentioning for the record.  The nature of open source means that contributors will come and go.  As such @author tags can create a false sense of ownership over portions of the code-base.  @author annotations can prevent others from contributing to certain files because they may feel it's "someone domain".
+``@author`` annotations are not permitted. There are specific reason for this which is worth mentioning for the record.  The nature of open source means that contributors will come and go.  As such ``@author`` tags can create a false sense of ownership over portions of the code-base.  ``@author`` annotations can prevent others from contributing to certain files because they may feel it's "someone domain".
 
-Next comes the "when should I add my own @author My Name?" - When should you be entitled to add your name?  If you merely touch the file, or if you fix a typo, or a bug - how extensive do the changes have to be?  It starts getting rather complicated. 
+Next comes the "when should I add my own ``@author`` My Name?" - When should you be entitled to add your name?  If you merely touch the file, or if you fix a typo, or a bug - how extensive do the changes have to be?  It starts getting rather complicated. 
 
-Open source is about contribution, not about name recognition, so for these reasons, the @author annotations are forbidden.
+Open source is about contribution, not about name recognition, so for these reasons, the ``@author`` annotations are forbidden.
 
 API Annotations
 ---------------
 
-@api - This annotation is used in function and method docblocks to declare it stable, public facing and intended for use by developers.  
+``@api`` - This annotation is used in function and method docblocks to declare it stable, public facing and intended for use by developers.  
 
 The reason for this annotation is that there is no way to know definitively from the visibility declarations the intention of an API or whether the API is considered stable because even if a method is declared public, it may be intended to be internal to the framework.  
 
-The @api annotation removes any ambiguity by expressly declaring what is meant to be public and stable so developers can rely on the interface.  Conversely, this also implies that everything without this annotation should be considered internal or unstable.  
+The ``@api`` annotation removes any ambiguity by expressly declaring what is meant to be public and stable so developers can rely on the interface.  Conversely, this also implies that everything without this annotation should be considered internal or unstable.  
 
 This annotation must be used frugally and with careful consideration.
