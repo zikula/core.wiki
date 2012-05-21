@@ -3,20 +3,6 @@ Coding standards and Conventions
 
 When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code.
 
-Naming in General
------------------
-
-This overview of naming standards is expanded below:
-
-  - Variables, methods, and function names should only consist of numbers, letters and underscore. They must not start with a number. 
-  - Class names, depending on PEAR or PHP 5.3+ namespacing, may use either underscore or the backslash.
-  - Use camel casing to support improved readability.  
-  - Everything except class names, should start with a lowercase letter, i.e. methods, functions and variable names. 
-  - Class names must start with a capital letter.
-  - Acronyms should not be all caps but follow the camel casing rules above as if they were normal words.  If they start in a variable name, method or function then start with lowercase `sqlArray`, if they appear anywhere else, they start with a capital letter, `filteredSqlStatement`.
-  - Array keys should be all lowercase.
-  - Constants should be in upper case letters only and may also contain numbers and underscores, but must start with a letter.
-
 PHP Files
 ---------
 
