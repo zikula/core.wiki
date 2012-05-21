@@ -3,25 +3,10 @@ Coding standards and Conventions
 
 When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow PSR-0, PSR-1 and PSR-2 as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code.
 
-Text Editor/IDE Settings
-------------------------
-
-  - Tabs should be inserted as 4 spaces. 
-  - No white space at end of lines (set to auto-remove trailing white space at end of line).
-  - Text files should be in UTF-8 format.
-  - Existing tab characters should be converted to spaces when found.
-  - Use single line feeds (Unix line endings) for text files.
-    - ref: http://help.github.com/dealing-with-lineendings/ 
-
-.. note::
-
-   When using git in a Windows environment, git might be translating line endings to Windows line endings on fetch/pull and back to Unix line endings on push. See instructions on properly configuring git in a Windows environment for more information. If git is configured this way, then Windows line endings (CR followed by a LF) can be ignored while working with the file. 
-
-
 Naming in General
 -----------------
 
-This overview of naming standards is expanded below::
+This overview of naming standards is expanded below:
 
   - Variables, methods, and function names should only consist of numbers, letters and underscore. They must not start with a number. 
   - Class names, depending on PEAR or PHP 5.3+ namespacing, may use either underscore or the backslash.
