@@ -1,7 +1,7 @@
 Coding standards and Conventions
 ================================
 
-When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow PSR-0, PSR-1 and PSR-2 as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code.
+When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code.
 
 Naming in General
 -----------------
@@ -211,3 +211,8 @@ The reason for this annotation is that there is no way to know definitively from
 The ``@api`` annotation removes any ambiguity by expressly declaring what is meant to be public and stable so developers can rely on the interface.  Conversely, this also implies that everything without this annotation should be considered internal or unstable.  
 
 This annotation must be used frugally and with careful consideration.
+
+.. _`PSR-0`: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
+.. _`PSR-1`: https://github.com/pmjones/fig-standards/blob/psr-1-style-guide/proposed/PSR-1-basic.md
+.. _`PSR-2`: https://github.com/pmjones/fig-standards/blob/psr-1-style-guide/proposed/PSR-2-advanced.md
+.. _`PHP-CS-Fixer`: https://github.com/fabpot/PHP-CS-Fixer
