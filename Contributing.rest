@@ -123,8 +123,8 @@ All pull requests must have the following template in the description dialog box
     Fixes tickets: [comma separated list of tickets fixed by the PR]
     References: [comma separated list of tickets]
     License of the code: LGPLv3+
-    Documentation PR: [The reference to the documentation PR if any]
-    Todo: [list of todos pending]
+    Documentation PR: [reference to any docs PR]
+    Todo: [list of todos]
 
 For example::
 
