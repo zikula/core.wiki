@@ -67,7 +67,7 @@ Please note there is no performance gain from using single quotes over double qu
 
 Reasons for double quotes are to evaluate variables or properties, or to avoid ugly escaping of single quotes::
 
-    $message = 'John wants you to call him today";
+    $message = 'John wants you to call him today';
     $message = "Today's news is good for a change";
 
 When concatenating strings, use double quotes where possible.  Here are some examples of this::
