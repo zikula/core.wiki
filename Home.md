@@ -8,6 +8,7 @@ Index
 * [Release Testing Guidelines](https://github.com/zikula/core/wiki/Release-Testing-Guidelines)
 * [CLA](https://github.com/zikula/core/wiki/Zikula-Contributor-License-Agreement)
 
+Information copied from http://community.zikula.org/
 * [Module-Branch,Tag and Versioning](https://github.com/zikula/core/wiki/Module-Branch,-Tag-and-Versioning)
 * [GIT Repository Layout](https://github.com/zikula/core/wiki/GIT-Repository-Layout)
 * [Composer Dependency Manager](https://github.com/zikula/core/wiki/Composer-Dependency-Manager)
