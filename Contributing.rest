@@ -116,28 +116,41 @@ If the PR is not ready to be merged, you may prefix with ``[WIP]``. This allows 
 
 All pull requests must have the following template in the description dialog box::
 
-    Bug fix: [yes|no]
-    Feature addition: [yes|no]
-    Backwards compatibility break: [yes|no]
-    Tests pass: [yes|no|na]
-    Fixes tickets: [comma separated list of tickets fixed by the PR]
-    References: [comma separated list of tickets]
-    License of the code: LGPLv3+
-    Documentation PR: [reference to any docs PR]
-    Todo: [list of todos]
+```
+| Q             | A
+| ------------- | ---
+| Bug fix?      | [yes|no]
+| New feature?  | [yes|no]
+| BC breaks?    | [yes|no]
+| Deprecations? | [yes|no]
+| Tests pass?   | [yes|no]
+| Fixed tickets | [comma separated list of tickets fixed by the PR]
+| License       | MIT
+| Doc PR        | [The reference to the documentation PR if any]
+```
 
-For example::
+For example:
 
-    Bug fix: yes
-    Feature addition: no
-    Backwards compatibility break: yes
-    Tests pass: yes
-    Fixes tickets: #1234, #4321
-    References: #5678
-    License of the code: LGPLv3+
-    Documentation PR: #9876
-    Todo: -
-    
+```
+| Q             | A
+| ------------- | ---
+| Bug fix?      | no
+| New feature?  | no
+| BC breaks?    | no
+| Deprecations? | no
+| Tests pass?   | yes
+| Fixed tickets | #12, #43
+| License       | MIT
+| Doc PR        | zikula/zikula-docs#123
+```
+
+If there are any todos, please use this template:
+
+```
+- [ ] fix the tests as they have not been updated yet
+- [ ] submit changes to the documentation
+- [ ] document the BC breaks
+```
 
 Below this, you may add any extra information and description text required. Please be as descriptive and informative as possible.
 
