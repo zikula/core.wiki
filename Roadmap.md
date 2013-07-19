@@ -1,10 +1,26 @@
-Zikula Core 1.x Roadmap
-=======================
+Zikula Core Roadmap
+===================
+
+General Goals
+-------------
+
+  - Maintenance releases every 3-5 months 
+  - LTS releases last at least 2 years
+
+Core 1.3 LTS 
+------------
+EOL 2015
+
+1.3.6 Bug fix and forward compatibility layer
 
 Core 1.4
 --------
+EOL TBD
 
-  - Drop Prototype and introduce jQuery
-  - Make module structure more like Symfony2 Bundles to help future transition to Zikula Core 2.0
-  - Deprecate Zikula_EventManager and Zikula_ServiceManager in favour of Symfony2 EventDispatcher
-    and Symfony2 Dependency Injection Components
+TBD
+
+Core 2.0
+--------
+EOL TDB
+
+TBD
