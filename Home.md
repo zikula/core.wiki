@@ -1,7 +1,7 @@
 Index
 -----
 
-* [Roadmap](https://github.com/zikuila.core/wiki/Roadmap)
+* [Roadmap](https://github.com/zikula/core/wiki/Roadmap)
 * [Coding Standards](https://github.com/zikula/core/wiki/Coding-Standards)
 * [Contributing](https://github.com/zikula/core/wiki/Contributing)
 * [Commit Guidelines](https://github.com/zikula/core/wiki/Commit-Guidelines)
