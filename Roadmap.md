@@ -1,6 +1,3 @@
-Zikula Core Roadmap
-===================
-
 General Goals
 -------------
 
