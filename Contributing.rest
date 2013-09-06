@@ -171,3 +171,4 @@ Please follow these guidelines when contributing
 
   * `Coding Standards <https://github.com/zikula/core/wiki/Coding-Standards>`_
   * `Commit Guidelines <https://github.com/zikula/core/wiki/Commit-Guidelines>`_
+  
