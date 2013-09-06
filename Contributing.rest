@@ -118,8 +118,8 @@ All pull requests must have the following template in the description dialog box
 | BC breaks?    | [yes|no]
 | Deprecations? | [yes|no]
 | Tests pass?   | [yes|no]
-| Refs tickets  | [comma separated list of tickets fixed by the PR]
 | Fixed tickets | [comma separated list of tickets fixed by the PR]
+| Refs tickets  | [comma separated list of tickets fixed by the PR]
 | License       | MIT
 | Doc PR        | [The reference to the documentation PR if any]
 ```
@@ -134,8 +134,8 @@ For example:
 | BC breaks?    | no
 | Deprecations? | no
 | Tests pass?   | yes
-| Refs tickets  | #10
 | Fixed tickets | #12, #43
+| Refs tickets  | #10
 | License       | MIT
 | Doc PR        | zikula/zikula-docs#123
 ```
