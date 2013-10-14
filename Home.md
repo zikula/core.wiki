@@ -1,13 +1,15 @@
 Index
 -----
 
-* [Roadmap](https://github.com/zikula/core/wiki/Roadmap)
-* [Coding Standards](https://github.com/zikula/core/wiki/Coding-Standards)
-* [Contributing](https://github.com/zikula/core/wiki/Contributing)
-* [Commit Guidelines](https://github.com/zikula/core/wiki/Commit-Guidelines)
-* [Release Management](https://github.com/zikula/core/wiki/Release-Management)
-* [Release Testing Guidelines](https://github.com/zikula/core/wiki/Release-Testing-Guidelines)
-* [CLA](https://github.com/zikula/core/wiki/Zikula-Contributor-License-Agreement)
+* [Roadmap](Roadmap)
+* [Coding Standards](Coding-Standards)
+* [Contributing](Contributing)
+* [Commit Guidelines](Commit-Guidelines)
+* [Release Management](Release-Management)
+* [Release Testing Guidelines](Release-Testing-Guidelines)
+* [CLA](https://github.com/(Zikula-Contributor-License-Agreement)
+
+* [Module Development Best Practices](Module-Development-Best-Practices)
 
 Information copied from http://community.zikula.org/
 * [Module-Branch,Tag and Versioning](https://github.com/zikula/core/wiki/Module-Branch,-Tag-and-Versioning)
