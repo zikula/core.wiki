@@ -1,6 +1,3 @@
-Index
------
-
 * [Full Index](wiki/_pages)
 
 * [Roadmap](wiki/Roadmap)
