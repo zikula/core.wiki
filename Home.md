@@ -1,7 +1,7 @@
 Index
 -----
 
-* [Roadmap](Roadmap)
+* [Roadmap](wiki/Roadmap)
 * [Coding Standards](Coding-Standards)
 * [Contributing](Contributing)
 * [Commit Guidelines](Commit-Guidelines)
