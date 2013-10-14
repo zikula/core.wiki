@@ -3,7 +3,7 @@ This document describes best practices for module development. This applies to a
 Module APIs
 -----------
 
-Module APIs are strictly and only for features you wish to expose at programming level to other modules. They are not for general helpers, for example as a helper in a controller.
+Module APIs are strictly and only for features you wish to expose at programming level to other modules. They are not for general helpers, for example as a helper in a controller.  Module APIs should generally not emit flash messages. Display of errors would be up to the controller. Use a logger instead for debugging purposes.
 
 Parameter Validation
 --------------------
