@@ -177,8 +177,8 @@ All functions (except lambda functions) and class methods must have a docblock t
      */
 
 Please note that classes in docblocks resolve to the relative namespace of the class, so where
-appropriate you must use a leading backslash or `\` or use an import statement `use`. Docblocks
-understand imports and classes vs FCQN is preferred.
+appropriate you must use a leading backslash or ``\`` or use an import statement ``use`` when the 
+class is outside of the current namespace. Docblocks understand imports and classes vs FCQN is preferred.
 
 Author Annotations
 ------------------
