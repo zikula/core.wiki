@@ -198,6 +198,8 @@ The reason for this annotation is that there is no way to know definitively from
 
 The ``@api`` annotation removes any ambiguity by expressly declaring what is meant to be public and stable so developers can rely on the interface.  Conversely, this also implies that everything without this annotation should be considered internal or unstable.
 
+This annotation must be used frugally and with careful consideration.
+
 New and Deprecated APIs
 -----------------------
 
