@@ -201,7 +201,7 @@ The ``@api`` annotation removes any ambiguity by expressly declaring what is mea
 New and Deprecated APIs
 -----------------------
 
-Please mark deprecated APIs with `@deprecated since x.x.x`. If there is alternative, use `@deprecated since x.x.x use Bar instead`.
+Please mark deprecated APIs with ``@deprecated since x.x.x``. If there is alternative, add ``@see Foo::Bar() instead``. 
 
 If a new API is added, you may mark it as `@since x.x.x`.
 
