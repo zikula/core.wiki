@@ -167,9 +167,9 @@ All functions (except lambda functions) and class methods must have a docblock t
      * Extra details can go here in a paragraph or paragraphs as
      * necessary.
      *
-     * @param string  $id     Id.
-     * @param \Foo\Bar $bar    Bar instance
-     * @param boolean $shared Shared type.
+     * @param string   $id     Id.
+     * @param \Foo\Bar $bar   Bar instance
+     * @param boolean  $shared Shared type.
      *
      * @throws \InvalidArgumentException If ID is invalid.
      *
