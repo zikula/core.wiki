@@ -1,6 +1,3 @@
-Coding standards and Conventions
-================================
-
 When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code. Existing code can be easily reformatted in most IDEs or using the `PHP-CS-Fixer`_ utility.
 
 Please configure your IDE/editor to comply with these standards by default to reduce accidental error.
@@ -11,7 +8,7 @@ PHP Files
 Immediately after the PHP opening tag, on a new line, there should be a file-level docblock.  Below is the template (year can be adjusted as apropriate)::
 
     /**
-     * Copyright 2009-2012 Zikula Foundation
+     * Copyright 2009-2013 Zikula Foundation
      *
      * This work is contributed to the Zikula Foundation under one or more
      * Contributor Agreements and licensed to You under the following license:
@@ -27,7 +24,7 @@ Javascript Files
 
 Non vendor javascript files may use a shortened header:
 
-    // Copyright 2010 Zikula Foundation, licensed LGPLv3 or any later version.
+    // Copyright 2013 Zikula Foundation, licensed LGPLv3 or any later version.
 
 Arrays
 ------
@@ -171,14 +168,17 @@ All functions (except lambda functions) and class methods must have a docblock t
      * necessary.
      *
      * @param string  $id     Id.
-     * @param Foo\Bar $bar    Bar instance
+     * @param \Foo\Bar $bar    Bar instance
      * @param boolean $shared Shared type.
      *
      * @throws \InvalidArgumentException If ID is invalid.
      *
-     * @return Foo\Bar Returns Bar instance
+     * @return \Foo\Bar Returns Bar instance
      */
 
+Please note that classes in docblocks resolve to the relative namespace of the class, so where
+appropriate you must use a leading backslash or `\` or use an import statement `use`. Docblocks
+understand imports and classes vs FCQN is preferred.
 
 Author Annotations
 ------------------
