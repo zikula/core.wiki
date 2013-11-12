@@ -5,6 +5,6 @@ Zikula leverages the following technologies:
   - Doctrine Extensions
   - Twig (latest)
   - SwiftMailer (latest)
-  - Twitter Bootstrap 3 + FontAwesome
+  - Twitter Bootstrap 3 + FontAwesome 4
   - jQuery 1 (latest)
 
