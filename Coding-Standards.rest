@@ -5,18 +5,15 @@ Please configure your IDE/editor to comply with these standards by default to re
 PHP Files
 ---------
 
-Immediately after the PHP opening tag, on a new line, there should be a file-level docblock.  Below is the template (year can be adjusted as apropriate)::
+Immediately after the PHP opening tag, on a new line, there should be a file-level docblock.  Below is the template (year can be adjusted as appropriate)::
 
     /**
-     * Copyright 2009-2013 Zikula Foundation
+     * This file is part of the Zikula package.
      *
-     * This work is contributed to the Zikula Foundation under one or more
-     * Contributor Agreements and licensed to You under the following license:
+     * Copyright Zikula Foundation - http://zikula.org/
      *
-     * @license GNU/LGPLv3 (or at your option, any later version).
-     *
-     * Please see the NOTICE file distributed with this source code for further
-     * information regarding copyright and licensing.
+     * For the full copyright and license information, please view the LICENSE
+     * file that was distributed with this source code.
      */
 
 Javascript Files
@@ -24,7 +21,7 @@ Javascript Files
 
 Non vendor javascript files may use a shortened header:
 
-    // Copyright 2013 Zikula Foundation, licensed LGPLv3 or any later version.
+    // Copyright 2013 Zikula Foundation, licensed MIT.
 
 Arrays
 ------
