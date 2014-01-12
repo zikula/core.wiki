@@ -19,7 +19,7 @@ Immediately after the PHP opening tag, on a new line, there should be a file-lev
 Javascript Files
 ----------------
 
-Non vendor javascript files may use a shortened header:
+Non vendor javascript files may use a shortened header::
 
     // Copyright Zikula Foundation, licensed MIT.
 
