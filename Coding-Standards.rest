@@ -21,7 +21,7 @@ Javascript Files
 
 Non vendor javascript files may use a shortened header:
 
-    // Copyright 2013 Zikula Foundation, licensed MIT.
+    // Copyright Zikula Foundation, licensed MIT.
 
 Arrays
 ------
