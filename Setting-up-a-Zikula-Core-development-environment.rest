@@ -1,0 +1,13 @@
+This document is intended to be a place to collect useful techniques for developing the Zikula Core. It is required that you have set up the basic git repository like described `here <https://github.com/zikula/core/wiki/Contributing#setup>`_.
+
+Enable `debug` and set kernel environment to `dev`
+-----------------------------------------
+If not already configured, it is recommend to set the kernel environment to `dev` and set `debug` to true. To do so, adjust the parameters in your `app/config/parameters.yml <https://github.com/zikula/core/blob/1.3/src/app/config/parameters.yml>`_ file.
+
+`custom_parameters.yml` and `personal_config.php`
+-------------------------------------------------
+To avoid version control conflicts and avoid committing your database password when specifying your configuration options in `app/config/parameters.yml <https://github.com/zikula/core/blob/1.3/src/app/config/parameters.yml>`_ and `config/config.php <https://github.com/zikula/core/blob/1.3/src/config/config.php>`_, copy them to `app/config/custom_parameters.yml` and `config_personal_config.php` and specify your configuration in there. These files will override all settings and will be ignored by git.
+
+Email sending
+-------------
+Emails are always difficult to handle during development, especially if you want to test a module sending lot's of them, i.e. a newsletter module. Of course you don't want to spam other peoples inboxes, and always use your own email address instead. But this leads to problems when your module only allows unique emails. To overcome this problem, follow the instructions in the `official Symfony documentation <http://symfony.com/doc/current/cookbook/email/dev_environment.html>`_ and either disable sending completely or redirect all emails to your development email address.
