@@ -9,6 +9,7 @@
 * [Release Testing Guidelines](wiki/Release-Testing-Guidelines)
 * [CLA](https://github.com/(wiki/Zikula-Contributor-License-Agreement)
 
+* [Setting up a core development environment](wiki/Setting-up-a-Zikula-Core-development-environment)
 * [Module Development Best Practices](wiki/Module-Development-Best-Practices)
 
 Information copied from http://community.zikula.org/
