@@ -38,3 +38,62 @@ Controller Behaviour
 --------------------
 
 A controller must either return a `Response` or throw a PHP Exception. It should never stop the execution flow under any circumstances. 
+
+Javascript & jQuery
+-------------------
+Taken from [here](https://github.com/zikula/core/issues/1041).
+
+### Jquery plugins
+
+These should always be wrapped in the following format:
+
+    (function($) {
+        ... here goes our code...
+    })(jQuery)
+
+### Forward compatibility
+
+Starting from 1.3.6 we can use jQuery in the core, and the best practice is to enclose all code in an anonymous function, so if you need to write a piece of JS in an HTML page use:
+
+    <script>
+        (function($) {
+            $('element').hide();
+        })(jQuery)
+    </script>
+
+This means you **do not** have to use jQuery in `.noConflict()` mode. Within these constructs you MUST use native `$`
+
+### Full example
+
+The example below shows how one would use anonymous functions and take care of global variables (taken from http://jsfiddle.net/UErVh/).
+
+This shows how local variables won't leek and if you need something global you have to make it explicit:
+
+    var myExistingGlobalNamespace = {}; // this could be defined somewhere else as for example: window.myExistingGlobalNamespace = {}
+    (function($){
+        function simple() {
+            console.log('simple');
+        };
+        var otherSimple = function() {
+            console.log('otherSimple');
+        };
+        window.myGlobalFunction = function() {
+            console.log('myGlobalFunction');
+        };
+        myExistingGlobalNamespace.myMethod = function() {
+            console.log('myMethod');
+        };
+    })(jQuery)
+    try {
+        simple(); // ReferenceError: simple is not defined
+    } catch (e) {
+        console.log('this is undefined');
+    }
+    try {
+        otherSimple(); // ReferenceError: otherSimple is not defined
+    } catch (e) {
+        console.log('this is undefined');
+    }
+
+    myGlobalFunction(); // myGlobalFunction
+    myExistingGlobalNamespace.myMethod(); // myMethod
