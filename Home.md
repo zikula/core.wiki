@@ -7,7 +7,7 @@
 * [Commit Guidelines](wiki/Commit-Guidelines)
 * [Release Management](wiki/Release-Management)
 * [Release Testing Guidelines](wiki/Release-Testing-Guidelines)
-* [CLA](https://github.com/(wiki/Zikula-Contributor-License-Agreement)
+* [CLA](wiki/Zikula-Contributor-License-Agreement)
 
 * [Setting up a core development environment](wiki/Setting-up-a-Zikula-Core-development-environment)
 * [Module Development Best Practices](wiki/Module-Development-Best-Practices)
