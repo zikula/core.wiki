@@ -8,9 +8,15 @@ Core 1.3 LTS
 ------------
 EOL 2015
 
-1.3.6 Bug fix and forward compatibility layer
+1.3.7 Bug fix and forward compatibility layer
 
 Core 1.4
+--------
+EOL TBD
+
+TBD
+
+Core 1.5
 --------
 EOL TBD
 
