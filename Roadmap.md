@@ -8,7 +8,7 @@ Core 1.3 LTS
 ------------
 EOL 2015
 
-1.3.7 Bug fix and forward compatibility layer
+1.3.9 security release for the Core 1.3.x series.
 
 Core 1.4
 --------
