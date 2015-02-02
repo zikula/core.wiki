@@ -11,3 +11,7 @@ Where the real magic happens however is they way in which Composer is able to so
 Composer's last piece of magic is it's ability to autoload PSR-0 compliant library, and in fact, most non-compliant libraries also as it generates an autoloader specific to your requirements. Clever stuff!
 
 Next time you get the source version of Zikula Core 1.4, please checkout the README.md for instructions on how to run Composer
+
+
+
+Homepage and documentation: https://getcomposer.org/
