@@ -1,5 +1,5 @@
 1. Update the POT file and commit.
-2. Update the Routes translation. Install Zikula locally and call:
+2. Update the Routes translation: Install Zikula locally and call the following command. Then rename the file to `routes.pot` and commit.
 
    ```
 php app/console translation:extract template --dir=system --output-format=po --output-dir=app/Resources/translations --enable-extractor=jms_i18n_routing --dir=lib/Zikula/Bundle
