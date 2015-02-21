@@ -5,6 +5,8 @@
 * [Coding Standards](wiki/Coding-Standards)
 * [Contributing](wiki/Contributing)
 * [Commit Guidelines](wiki/Commit-Guidelines)
+
+* [Release Process](wiki/Release-Process)
 * [Release Management](wiki/Release-Management)
 * [Release Testing Guidelines](wiki/Release-Testing-Guidelines)
 * [CLA](wiki/Zikula-Contributor-License-Agreement)
