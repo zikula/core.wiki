@@ -16,11 +16,6 @@ EOL TBD
 
 TBD
 
-Core 1.5
---------
-EOL TBD
-
-TBD
 
 Core 2.0
 --------
