@@ -7,6 +7,7 @@ Core 1.4.x
    ```
 php app/console translation:extract template --dir=system --output-format=po --output-dir=app/Resources/translations --enable-extractor=jms_i18n_routing --dir=lib/Zikula/Bundle
    ```
+(this is currently prevented from working by [this ticket](https://github.com/schmittjoh/JMSTranslationBundle/issues/201) and resolved by [this un-merged PR](https://github.com/schmittjoh/JMSTranslationBundle/pull/223))
 4. Wait for the Jenkins Build to finish.
 5. Download and install the Jenkins Build and very briefly check if it works.
 6. Add a new Release at GitHub.
