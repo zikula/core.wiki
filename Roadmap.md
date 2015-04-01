@@ -32,7 +32,17 @@ EOL TDB
 
 Standards:
 - [ ] removal of all 1.x Backward-compatibility
+  - [ ] remove Prototype/Scriptaculous
+  - [ ] remove Doctrine 1
+  - [ ] remove Smarty
+  - [ ] remove DBUtil
+- [ ] upgrade to Symfony 2.7 or 3.0
+- [ ] upgrade to latest LTS jQuery
+- [ ] upgrade to latest LTS bootstrap
+- [ ] upgrade to latest LTS Font-Awesome
 
 New Features:
-- [ ] fully implement Twig
-- [ ] fully implement Symfony Forms
+- [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
+- [ ] fully implement Symfony Forms ([#2034](https://github.com/zikula/core/issues/2034))
+- [ ] implement better asset dependency management ([#1832](https://github.com/zikula/core/issues/1832))
+- [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
