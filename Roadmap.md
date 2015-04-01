@@ -21,4 +21,9 @@ Core 2.0
 --------
 EOL TDB
 
-TBD
+Standards:
+- [ ] removal of all 1.x Backward-compatibility
+
+New Features:
+- [ ] fully implement Twig
+- [ ] fully implement Symfony Forms
