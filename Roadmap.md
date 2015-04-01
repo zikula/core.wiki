@@ -14,7 +14,16 @@ Core 1.4
 --------
 EOL TBD
 
-TBD
+Standards:
+- [x] maintain BC with 1.3.x
+
+New Features:
+- [x] Basic integration of Symfony
+  - [x] Symfony routing
+  - [x] Symfony events
+  - [x] Full Doctrine integration
+- [x] Namespaced extensions (psr-0 & psr-4)
+- [x] Integration of Composer and use of dependencies
 
 
 Core 2.0
