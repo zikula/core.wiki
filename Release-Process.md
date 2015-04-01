@@ -9,10 +9,9 @@ php app/console translation:extract template --dir=system --output-format=po --o
 (this is currently prevented from working by [this ticket](https://github.com/schmittjoh/JMSTranslationBundle/issues/201) and resolved by [this un-merged PR](https://github.com/schmittjoh/JMSTranslationBundle/pull/223))
 3. Wait for the Jenkins Build to finish. Promote the build to QA and lock it ("Keep this build forever").
 4. Download and install the Jenkins Build and very briefly check if it works.
-5. Mark the Jenkins Build as QA.
-6. Add a new Release at GitHub.
-7. The Jenkins Build files should be copied automatically to the GitHub Release.
-8. The Release should appear at http://zikula.org.
+5. Add a new Release at GitHub.
+6. The Jenkins Build files should be copied automatically to the GitHub Release.
+7. The Release should appear at http://zikula.org.
 
 Core 1.3.x
 ==========
