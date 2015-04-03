@@ -7,7 +7,7 @@ There currently are two different places where translations are stored.
 
 1. The legacy `app/Resources/locale` folder: Have a look for the files zikula.pot and zikula_js.pot. Both *.pot files do have the summary of all translatable strings. These files must be translated into zikula.mo and zikula_js.mo and then placed into `app/Resources/locale/{lang}/LC_MESSAGES` (where `{lang}` is the standardized abbreviation for your language (e.g. `de` for german). A locale.ini is needed also. Copy the one you will find in ``/src/app/Resources/locale/en/locale.ini`` and make the apropriate changes for your language.
 
-2. The new `app/Resources/translations` folder: Copy all contained files to `<filename>.<lang>.po` (for example `routes.pot` => `routes.de.po`) and translate the `.po` files as usual.
+2. The new `app/Resources/translations` folder: Copy all contained files to `<filename>.<lang>.po` (for example `routes.template.po` => `routes.de.po`) and translate the `.po` files as usual.
 
 Updating your language or creating a new one is very similar. If you are starting from scratch you open poedit and create a new .po file. The .po file is similar to the .pot but contains some more information and the translation itself. While creating a new zikula.po file you will be asked the language, the translator and so on. For details see the documentation of poedit. If you already have an old translation on hand you open this one instead of creating a new one.
 
