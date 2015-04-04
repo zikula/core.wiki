@@ -48,3 +48,4 @@ New Features:
 - [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
 - [ ] replace static Util classes with services accessible from container.
 - [ ] further modularize code, e.g. move all Entities to respective modules.
+- [ ] add hidden panel admin interface
