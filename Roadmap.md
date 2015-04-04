@@ -36,7 +36,7 @@ Standards:
   - [ ] remove Doctrine 1
   - [ ] remove Smarty
   - [ ] remove DBUtil
-- [ ] upgrade to Symfony 2.7 or 3.0
+- [ ] upgrade to Symfony 2.7 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
