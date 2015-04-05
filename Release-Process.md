@@ -1,7 +1,7 @@
 Core 1.4.x
 ==========
 1. Ensure the Profile and Legal modules are 'released' or finalized
-2. Update the Routes translation: Install Zikula locally and call the following command. Then commit (this is currently prevented from working by [this ticket](https://github.com/schmittjoh/JMSTranslationBundle/issues/201) and resolved by [this un-merged PR](https://github.com/schmittjoh/JMSTranslationBundle/pull/223)). Temporary workaroud:
+2. Update the Routes translation: Install Zikula, **PageLock, Legal and Profile** locally and call the following command. Then commit (this is currently prevented from working by [this ticket](https://github.com/schmittjoh/JMSTranslationBundle/issues/201) and resolved by [this un-merged PR](https://github.com/schmittjoh/JMSTranslationBundle/pull/223)). Temporary workaroud:
    ```
 cd vendor/jms/translation-bundle/JMS/TranslationBundle
 git remote add cmfcmf git@github.com:cmfcmf/JMSTranslationBundle.git
