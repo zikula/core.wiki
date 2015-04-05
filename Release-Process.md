@@ -21,7 +21,7 @@ cd ../../../../../
 3. Wait for the Jenkins Build to finish. Promote the build to QA and lock it ("Keep this build forever").
 4. Download and install the Jenkins Build and very briefly check if it works.
 5. Create the build promotion ticket (@todo add template to the wiki).
-6. Add a new Release at GitHub. Make sure to replace release date and promotion ticket url. The Jenkins Build files should be copied automatically to the GitHub Release. The Release as well as a pending news article should appear at http://zikula.org.
+6. Add a new Release at GitHub. Select `This is a pre-release` if it is a RC. Make sure to replace release date and promotion ticket url. The Jenkins Build files should be copied automatically to the GitHub Release. The Release as well as a pending news article should appear at http://zikula.org.
 7. Activate the news article at http://zikula.org.
 8. Post on Twitter and Facebook (@todo, automate this process).
 
