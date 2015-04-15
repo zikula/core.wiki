@@ -5,7 +5,7 @@ Before you now start your translation have a look if your language is already tr
 
 There currently are two different places where translations are stored.
 
-1. The legacy `app/Resources/locale` folder: Have a look for the files zikula.pot and zikula_js.pot. Both *.pot files do have the summary of all translatable strings. These files must be translated into zikula.mo and zikula_js.mo and then placed into `app/Resources/locale/{lang}/LC_MESSAGES` (where `{lang}` is the standardized abbreviation for your language (e.g. `de` for german). A locale.ini is needed also. Copy the one you will find in ``/src/app/Resources/locale/en/locale.ini`` and make the apropriate changes for your language.
+1. The legacy `app/Resources/locale` folder: Have a look for the files zikula.pot and zikula_js.pot. Both *.pot files do have the summary of all translatable strings. These files must be translated into zikula.mo and zikula_js.mo and then placed into `app/Resources/locale/{lang}/LC_MESSAGES` (where `{lang}` is the standardized abbreviation for your language (e.g. `de` for german). A locale.ini is needed also. Copy the one you will find in ``/src/app/Resources/locale/en/locale.ini`` and make the appropriate changes for your language. To translate a module in Zikula 1.4.x, the file name must be in the format `modulename.mo`. To translate a module in Zikula 1.3.x, the file name must be in the format `module_modulename.mo`.
 
 2. The new `app/Resources/translations` folder: Copy all contained files to `<filename>.<lang>.po` (for example `routes.template.po` => `routes.de.po`) and translate the `.po` files as usual.
 
