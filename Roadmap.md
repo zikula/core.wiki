@@ -40,9 +40,11 @@ Standards:
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
+- [ ] require PHP 5.4+
 
 New Features:
 - [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
+  - [ ] implement Twig theming system
 - [ ] fully implement Symfony Forms ([#2034](https://github.com/zikula/core/issues/2034))
 - [ ] implement better asset dependency management ([#1832](https://github.com/zikula/core/issues/1832))
 - [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
