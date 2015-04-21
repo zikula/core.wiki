@@ -41,6 +41,7 @@ Standards:
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
 - [ ] require PHP 5.4+
+- [ ] move all extensions to PSR-4
 
 New Features:
 - [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
