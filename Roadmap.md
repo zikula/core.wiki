@@ -36,16 +36,19 @@ Standards:
   - [ ] remove Doctrine 1
   - [ ] remove Smarty
   - [ ] remove DBUtil
-- [ ] upgrade to Symfony 2.7 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
+- [ ] upgrade to Symfony 2.7, 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
-- [ ] require PHP 5.4+
-- [ ] move all extensions to PSR-4
+- [ ] require (at least) PHP >= 5.4 (http://php.net/eol.php) _probably php >= 5.5_
+    - PHP 5.4 is EOL (including security updates) as of 14 Sept 2015 (http://php.net/supported-versions.php)
+    - requires research on service providers and their installation base
+- [ ] move all extensions to PSR-4, remove support for PSR-0 ([#2424](https://github.com/zikula/core/issues/2424))
 
 New Features:
 - [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
   - [ ] implement Twig theming system
+  - [ ] fully implement gettext translation in twig templates 
 - [ ] fully implement Symfony Forms ([#2034](https://github.com/zikula/core/issues/2034))
 - [ ] implement better asset dependency management ([#1832](https://github.com/zikula/core/issues/1832))
 - [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
