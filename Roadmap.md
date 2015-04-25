@@ -44,6 +44,7 @@ Standards:
     - PHP 5.4 is EOL (including security updates) as of 14 Sept 2015 (http://php.net/supported-versions.php)
     - requires research on service providers and their installation base
 - [ ] move all extensions to PSR-4, remove support for PSR-0 ([#2424](https://github.com/zikula/core/issues/2424))
+- [ ] remove icon images and replace with font-awesome icons
 
 New Features:
 - [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
