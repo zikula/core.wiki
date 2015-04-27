@@ -35,7 +35,8 @@ Standards:
   - [ ] remove Prototype/Scriptaculous
   - [ ] remove Doctrine 1
   - [ ] remove Smarty
-  - [ ] remove DBUtil
+  - [ ] remove DBUtil/DBObject
+  - [ ] remove FormLib
 - [ ] upgrade to Symfony 2.7, 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
