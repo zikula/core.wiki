@@ -22,9 +22,10 @@ New Features:
   - [x] Symfony routing
   - [x] Symfony events
   - [x] Full Doctrine integration
+  - [x] Gettext Translation integration
 - [x] Namespaced extensions (psr-0 & psr-4)
 - [x] Integration of Composer and use of dependencies
-
+- [x] add hidden panel admin interface
 
 Core 2.0
 --------
@@ -37,7 +38,7 @@ Standards:
   - [ ] remove Smarty
   - [ ] remove DBUtil/DBObject
   - [ ] remove FormLib
-- [ ] upgrade to Symfony 2.7, 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
+- [ ] upgrade to Symfony 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
@@ -56,4 +57,3 @@ New Features:
 - [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
 - [ ] replace static Util classes with services accessible from container.
 - [ ] further modularize code, e.g. move all Entities to respective modules.
-- [ ] add hidden panel admin interface
