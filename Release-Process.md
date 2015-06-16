@@ -6,7 +6,7 @@ Core 1.4.x
 cd vendor/jms/translation-bundle/JMS/TranslationBundle
 git remote add cmfcmf git@github.com:cmfcmf/JMSTranslationBundle.git
 git fetch cmfcmf
-git checkout cmfcmf/fix-201
+git checkout -b cmfcmf/fix-201
 cd ../../../../../
    ```
 
