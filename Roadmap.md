@@ -39,6 +39,7 @@ Standards:
   - [ ] remove DBUtil/DBObject
   - [ ] remove FormLib
 - [ ] upgrade to Symfony 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
+  - [ ] upgrade to Doctrine 2.5+
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
