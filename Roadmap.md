@@ -43,9 +43,8 @@ Standards:
 - [ ] upgrade to latest LTS jQuery
 - [ ] upgrade to latest LTS bootstrap
 - [ ] upgrade to latest LTS Font-Awesome
-- [ ] require (at least) PHP >= 5.4 (http://php.net/eol.php) _probably php >= 5.5_
-    - PHP 5.4 is EOL (including security updates) as of 14 Sept 2015 (http://php.net/supported-versions.php)
-    - requires research on service providers and their installation base
+- [ ] require (at least) PHP >= 5.5
+    - requires research on service providers and their installation base ([#2509](https://github.com/zikula/core/issues/2509))
 - [ ] move all extensions to PSR-4, remove support for PSR-0 ([#2424](https://github.com/zikula/core/issues/2424))
 - [ ] remove icon images and replace with font-awesome icons
 
