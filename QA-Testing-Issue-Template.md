@@ -1,6 +1,6 @@
-## Replace BUILDNUMBER, JENKINSBUILDURL and ANNOUNCEMENTTEXT by the correct values!
+## Replace ZKVERSION, BUILDNUMBER, JENKINSBUILDURL and ANNOUNCEMENTTEXT by the correct values!
 
-### QA testing for release of 1.4.0 build #515
+### QA testing for release of ZKVERSION build #BUILDNUMBER
 
 Please test build [#BUILDNUMBER](JENKINSBUILDURL) and decide if it should become the next official release. __Anyone may participate in the testing process.__
 
