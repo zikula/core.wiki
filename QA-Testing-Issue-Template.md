@@ -1,5 +1,7 @@
 ## Replace BUILDNUMBER, JENKINSBUILDURL and ANNOUNCEMENTTEXT by the correct values!
 
+### QA testing for release of 1.4.0 build #515
+
 Please test build [#BUILDNUMBER](JENKINSBUILDURL) and decide if it should become the next official release. __Anyone may participate in the testing process.__
 
 Testing guidelines can be found in [Release Testing Guideline](https://github.com/zikula/core/wiki/Release-Testing-Guidelines)
