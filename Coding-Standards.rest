@@ -28,8 +28,8 @@ Arrays
 
 Array keys should always be in lower case and may use an underscore if readability is a concern::
 
-    array('mykey' => 1);
-    array('something_very_long' => 12345);
+    ['mykey' => 1];
+    ['something_very_long' => 12345];
 
 
 Class and Interface Naming
