@@ -7,7 +7,7 @@ PHP Files
 
 Immediately after the PHP opening tag, on a new line, there should be a file-level docblock.  Below is the template::
 
-    /**
+    /*
      * This file is part of the Zikula package.
      *
      * Copyright Zikula Foundation - http://zikula.org/
