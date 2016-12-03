@@ -1,7 +1,7 @@
 Zikula leverages the following technologies:
 
-  - Symfony Full Stack Framework 2.4
-  - Doctrine ORM 2.4
+  - Symfony Full Stack Framework 2.8
+  - Doctrine ORM 2.5
   - Doctrine Extensions
   - Twig (latest)
   - SwiftMailer (latest)
