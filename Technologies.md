@@ -6,5 +6,5 @@ Zikula leverages the following technologies:
   - Twig (latest)
   - SwiftMailer (latest)
   - Twitter Bootstrap 3 + FontAwesome 4
-  - jQuery 1 (latest)
+  - jQuery 2 (latest)
 
