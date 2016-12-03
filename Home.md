@@ -14,6 +14,6 @@
 * [Setting up a core development environment](wiki/Setting-up-a-Zikula-Core-development-environment)
 * [Module Development Best Practices](wiki/Module-Development-Best-Practices)
 
-Information copied from http://community.zikula.org/
+Information copied from http://zikula.org/
 * [Module-Branch,Tag and Versioning](wiki/Module-Branch,-Tag-and-Versioning)
 * [Composer Dependency Manager](wiki/Composer-Dependency-Manager)
