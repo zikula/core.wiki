@@ -65,6 +65,12 @@ When a build fails, the release process stops until another release
 candidate is announced based on a future build from the continuous
 integration server - this entire process will then repeat until a
 build is successfully promoted.
+_**Modified (time-based) QA Cycle**_
+When appropriate, the release manager may deem a QA Cycle to be time-based
+instead of vote-based as outlined above. In this case, the release manager
+will identify a release date and negative votes may prevent this release.
+If the negative votes do not prevent the release, the RC will be released
+on the date specified, even without positive votes to that end.
 General Release
 ---------------
 General releases are builds that have passed the release QA process
