@@ -5,7 +5,7 @@ Before you now start your translation have a look if your language is already tr
 
 The templates for the translations are located in`app/Resources/translations` folder: Copy all contained files to `<filename>.<lang>.po` (for example `zikula.template.po` => `zikula.de.po`) and translate the `.po` files as usual.
 
-Updating your language or creating a new one is very similar. If you are starting from scratch you open poedit and create a new .po file. A good idea is to use the poedit function `create the new file from po/pot`. While creating a new `zikula.<land>.po` file you will be asked the language, the translator and so on. For details see the documentation of poedit. If you already have an old translation on hand you open this one instead of creating a new one.
+Updating your language or creating a new one is very similar. If you are starting from scratch you open poedit and create a new .po file. A good idea is to use the poedit function `create the new file from po/pot`. While creating a new `zikula.<lang>.po` file you will be asked the language, the translator and so on. For details see the documentation of poedit. If you already have an old translation on hand you open this one instead of creating a new one.
 
 Now you can create your translation. In some strings there are special characters like %1. You should keep these in the string. There are also some special characters for plural strings. Also these should remain inside the translated string. For details of localization of gettext translations read the gettext manual.
 
