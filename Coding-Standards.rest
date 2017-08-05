@@ -57,8 +57,6 @@ The following rules apply to all classes and interfaces:
 Single/Double Quotes
 --------------------
 
-Please note there is no performance gain from using single quotes over double quotes.
-
 Reasons for double quotes are to evaluate variables or properties, or to avoid ugly escaping of single quotes::
 
     $message = 'John wants you to call him today';
@@ -103,14 +101,6 @@ If using 'not' logic, the exclamation mark should immediately precede the condit
   
     return !$this->flag; // invert a value
 
-
-Ternary Expressions
--------------------
-
-Shortcut conditional assignment should have a parenthesis around the condition::
-
-    $flag = ($condition) ? true : false;
-    
 
 Method Naming Conventions
 -------------------------
