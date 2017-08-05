@@ -127,15 +127,6 @@ Docblocks
 
 All PHP files should have a documentation block with the standard header [ref].
 
-All classes must have a class level docblock::
-
-    /**
-     * ServiceManager class.
-     */
-    class ServiceManager implements \ArrayAccess
-    {
-    }
-
 All properties must have a docblock which includes the ``@var`` annotation::
 
     /**
