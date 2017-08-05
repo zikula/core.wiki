@@ -1,18 +1,48 @@
-General Goals
--------------
+Core 2.1
+--------
+Expected release: August 2018
+New features:
+ - _unknown_
 
-  - Maintenance releases every 3-5 months 
-  - LTS releases last at least 2 years
+Core 2.0
+--------
+EOL TDB
 
-Core 1.3 LTS 
+Standards:
+- [x] removal of all 1.x Backward-compatibility
+  - [x] remove Prototype/Scriptaculous
+  - [x] remove Doctrine 1
+  - [x] remove Smarty
+  - [x] remove DBUtil/DBObject
+  - [x] remove FormLib
+- [x] Symfony 3.3
+- [x] jQuery 2.1 (jQueryUI 1.12)
+- [x] Bootstrap 3
+- [x] Font-Awesome 4.7
+- [x] require PHP >= 5.5.9
+- [x] move all extensions to PSR-4, remove support for PSR-0 ([#2424](https://github.com/zikula/core/issues/2424))
+- [x] remove icon images and replace with font-awesome icons
+
+New Features:
+- [x] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
+  - [x] implement Twig theming system
+  - [x] fully implement gettext translation in twig templates 
+- [x] fully implement Symfony Forms ([#2034](https://github.com/zikula/core/issues/2034))
+- [x] replace static Util classes with services accessible from container.
+
+Core 1.5 LTS
 ------------
-EOL 2015
+EOL TBD
 
-1.3.9 security release for the Core 1.3.x series.
+ - Maintains BC with 1.3 and 1.4 as much as possible.
+ - Maintains feature parity with Core-2.0.x as much as possible.
+ - Full integration of Symfony 2.8.x
 
 Core 1.4
 --------
-EOL TBD
+EOL February 2017
+
+1.4.6 last release in Core 1.4 series.
 
 Standards:
 - [x] maintain BC with 1.3.x
@@ -27,33 +57,8 @@ New Features:
 - [x] Integration of Composer and use of dependencies
 - [x] add hidden panel admin interface
 
-Core 2.0
+Core 1.3
 --------
-EOL TDB
+EOL 2015
 
-Standards:
-- [ ] removal of all 1.x Backward-compatibility
-  - [ ] remove Prototype/Scriptaculous
-  - [ ] remove Doctrine 1
-  - [ ] remove Smarty
-  - [ ] remove DBUtil/DBObject
-  - [ ] remove FormLib
-- [ ] upgrade to Symfony 2.8 or 3.0 ([#2398](https://github.com/zikula/core/issues/2398))
-  - [ ] upgrade to Doctrine 2.5+
-- [ ] upgrade to latest LTS jQuery
-- [ ] upgrade to latest LTS bootstrap
-- [ ] upgrade to latest LTS Font-Awesome
-- [ ] require (at least) PHP >= 5.5
-    - requires research on service providers and their installation base ([#2509](https://github.com/zikula/core/issues/2509))
-- [ ] move all extensions to PSR-4, remove support for PSR-0 ([#2424](https://github.com/zikula/core/issues/2424))
-- [ ] remove icon images and replace with font-awesome icons
-
-New Features:
-- [ ] fully implement Twig ([#1753](https://github.com/zikula/core/issues/1753))
-  - [ ] implement Twig theming system
-  - [ ] fully implement gettext translation in twig templates 
-- [ ] fully implement Symfony Forms ([#2034](https://github.com/zikula/core/issues/2034))
-- [ ] implement better asset dependency management ([#1832](https://github.com/zikula/core/issues/1832))
-- [ ] implement namespaced plugin architecture ([#1948](https://github.com/zikula/core/issues/1948))
-- [ ] replace static Util classes with services accessible from container.
-- [ ] further modularize code, e.g. move all Entities to respective modules.
+1.3.9 security release for the Core 1.3.x series.
