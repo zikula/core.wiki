@@ -3,7 +3,7 @@ Everyone is welcome to contribute code to the project. This document explain our
 Prerequisites
 -------------
 
-All contributors need to have an account at `Github <https://github.com>`_ and to sign the `CLA agreement <https://github.com/zikula/core/wiki/Zikula-Contributor-License-Agreement>`_ at https://admin.zikula.org/ (new registration required).
+All contributors need to have an account at `Github <https://github.com>`_ and to sign the `CLA agreement <https://www.clahub.com/agreements/zikula/core>`_ (registration required).
 
 Setup
 -----
