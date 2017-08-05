@@ -1,7 +1,3 @@
-Contributed by drak on Dec 17, 2012 - 02:35 PM at http://community.zikula.org/
-
-Since we started using GIT some years ago, a branch and tagging convention has grown in the PHP community and been cemented by Composer PHP dependency management. These changes to branch and tag naming are compulsory for Zikula modules and will aid future automation.
-
 Modules must be released with versioning that represents the a.b.c Semantic Versioning (http://semver.org/). For example 2.3.0, 2.3.1 … 2.3.12 and so on. Where the c is the maintenance (bugfix) version.
 
 If you maintain just one version series, then you should have just the master branch. e.g.
