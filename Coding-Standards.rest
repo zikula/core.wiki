@@ -1,4 +1,4 @@
-When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-0`_, `PSR-1`_ and `PSR-2`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code. Existing code can be easily reformatted in most IDEs or using the `PHP-CS-Fixer`_ utility.
+When contributing to any Zikula Project, you must follow the these standards.  Zikula's standards follow `PSR-1`_, `PSR-2`_ and `PSR-4`_ as a base with specific additions (not covered by the PSRs). These standards are recommended module development to maintain consistency across all code. Existing code can be easily reformatted in most IDEs or using the `PHP-CS-Fixer`_ utility.
 
 Please configure your IDE/editor to comply with these standards by default to reduce accidental error.
 
@@ -204,7 +204,7 @@ Please mark deprecated APIs with ``@deprecated since x.x.x``. If there is altern
 
 If a new API is added, you may mark it as `@since x.x.x`.
 
-.. _`PSR-0`: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md
-.. _`PSR-1`: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md
-.. _`PSR-2`: https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-2-coding-style-guide.md
+.. _`PSR-1`: http://www.php-fig.org/psr/psr-1/
+.. _`PSR-2`: http://www.php-fig.org/psr/psr-2/
+.. _`PSR-4`: http://www.php-fig.org/psr/psr-4/
 .. _`PHP-CS-Fixer`: https://github.com/fabpot/PHP-CS-Fixer
