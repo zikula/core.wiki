@@ -1,6 +1,7 @@
 Core 2.1
 --------
 Expected release: August 2018
+
 New features:
  - _unknown_
 
