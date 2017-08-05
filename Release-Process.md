@@ -34,7 +34,3 @@ Core 1.3.x
 5. Add a new Release at GitHub.
 6. The Jenkins Build files should be copied automatically to the GitHub Release.
 7. The Release should appear at http://zikula.org.
-
-The Release Process
-===================
-![](https://www.lucidchart.com/publicSegments/view/55903985-3db4-49e6-b7fc-67dc0a005377/image.png)
