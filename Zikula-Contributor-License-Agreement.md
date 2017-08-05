@@ -34,4 +34,4 @@ These terms will be governed by the laws of the State of Delaware and applicable
 Electronic signature
 --------------------
 
-You may sign this agreement electronically at the [Zikula Account Administration Website](https://admin.zikula.org/zas/account) (new registration is required).
+You must sign this agreement electronically at https://www.clahub.com/agreements/zikula/core
