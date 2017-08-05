@@ -41,7 +41,6 @@ A controller must either return a `Response` or throw a PHP Exception. It should
 
 Javascript & jQuery
 -------------------
-Taken from [here](https://github.com/zikula/core/issues/1041).
 
 ### Jquery plugins
 
@@ -53,7 +52,7 @@ These should always be wrapped in the following format:
 
 ### Forward compatibility
 
-Starting from 1.3.6 we can use jQuery in the core, and the best practice is to enclose all code in an anonymous function, so if you need to write a piece of JS in an HTML page use:
+Enclose all code in an anonymous function, so if you need to write a piece of JS in an HTML page use:
 
     <script>
         (function($) {
