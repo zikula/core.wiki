@@ -1,5 +1,4 @@
-Zikula translations are based on [gettext](https://www.gnu.org/software/gettext/). You will need to create the languge specific set of `.po` files from `*.template.po` files. A nice tool called [poedit](http://poedit.net/) is available for this purpose. There are other tools as well, but Poedit is recommended.
-
+Zikula translations are based on [gettext](https://www.gnu.org/software/gettext/). You will need to create the languge specific set of `.po` files from `*.template.po` files. A nice tool called [poedit](https://poedit.net/) is available for this purpose. There are other tools as well, but Poedit is recommended.
 
 Before you now start your translation have a look if your language is already translated! You may want to look at https://github.com/zikula-communities. Even if your language is not the latest you can use it as a good starting point.
 
