@@ -2,7 +2,7 @@ This document describes the release management process which describes the manua
 
 ## Continuous Integration
 
-Builds are created automatically as part of continuous integration. Various time consuming tasks are automated including running various tests and gathering metrics which are stored and graphed. The continuous integration will ultimately package a final release packages.
+Builds are created automatically as part of continuous integration. Various time consuming tasks are automated including running various tests and gathering metrics which are stored and graphed. The continuous integration will ultimately package the final release packages.
 
 ## Preview Releases (PR)
 
@@ -32,4 +32,4 @@ Anyone may participate in testing at any phase of the development and release cy
 
 ## Guidelines
 
-There are no specific rules that must be followed in testing.  For "Preview Releases" general testing through using the software is recommended.  During "Release Candidate" testing, special attention must be placed on thoroughly testing installation and upgrade as well as looking at the integrity and content of the archives. Just because the builds are packaged automatically, doesn't mean it will always be perfect.
+There are no specific rules that must be followed in testing. For "Preview Releases" general testing through using the software is recommended. During "Release Candidate" testing, special attention must be placed on thoroughly testing installation and upgrade as well as looking at the integrity and content of the archives. Just because the builds are packaged automatically, doesn't mean it will always be perfect.
