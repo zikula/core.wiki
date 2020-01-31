@@ -1,4 +1,4 @@
-This document is intended to be a place to collect useful techniques for developing the Zikula Core. It is required that you have set up the basic git repository like described `here <https://github.com/zikula/core/wiki/Contributing#setup>`_.
+This document is intended to be a place to collect useful techniques for developing the Zikula Core. It is required that you have set up the basic git repository like described [here](https://github.com/zikula/core/wiki/Contributing#setup).
 
 ## Enable `debug` and set kernel environment to `dev`
 
