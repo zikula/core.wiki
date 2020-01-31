@@ -10,7 +10,6 @@
 
 ## Releases
 
-* [Release Process](wiki/Release-Process)
 * [Release Management](wiki/Release-Management)
 * [Release Testing Guidelines](wiki/Release-Testing-Guidelines)
 
