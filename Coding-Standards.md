@@ -6,7 +6,7 @@ Please configure your IDE/editor to comply with these standards by default to re
 
 Immediately after the PHP opening tag, on a new line, there should be a file-level docblock.  Below is the template:
 
-```
+```php
 /*
  * This file is part of the Zikula package.
  *
