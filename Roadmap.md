@@ -1,3 +1,7 @@
+This document shows the important major steps in the Zikula roadmap.
+
+Please read [this roadmap doc](https://github.com/zikula/core/blob/master/ROADMAP.md), too.
+
 ## Core 3.0
 
 Expected release: TBD
