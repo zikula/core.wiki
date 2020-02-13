@@ -1,7 +1,3 @@
-## Releases
-
-* [Release Management](wiki/Release-Management)
-* [Release Testing Guidelines](wiki/Release-Testing-Guidelines)
 
 ## Extension development
 
