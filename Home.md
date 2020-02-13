@@ -1,5 +1,3 @@
-* [Full Index](wiki/_pages)
-
 ## Releases
 
 * [Release Management](wiki/Release-Management)
